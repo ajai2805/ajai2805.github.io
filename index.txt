@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The BA Desk</title>
+<style>
+:root{--bg:#f7f6f2;--card:#ffffff;--text:#1d2330;--muted:#5b6475;--accent:#1f5f8b;--accent-soft:#e3eef6;--warm:#b5651d;--line:#e2e0d9}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#14171d;--card:#1c2028;--text:#e8eaef;--muted:#a3abba;--accent:#7cb8e0;--accent-soft:#1f2f3c;--warm:#e0a36a;--line:#2c313b}}
+:root[data-theme="dark"]{--bg:#14171d;--card:#1c2028;--text:#e8eaef;--muted:#a3abba;--accent:#7cb8e0;--accent-soft:#1f2f3c;--warm:#e0a36a;--line:#2c313b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.6}
+a{color:var(--accent)}
+</style>
+</head>
+<body>
+<header>
+<div style="border-bottom:1px solid var(--line);background:var(--card)">
+<div style="max-width:960px;margin:0 auto;padding:14px 16px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px">
+<a href="#" style="text-decoration:none;color:var(--text);font-weight:800;font-size:20px">The BA <span style="color:var(--accent)">Desk</span></a>
+<nav style="display:flex;flex-wrap:wrap;gap:16px;font-size:15px">
+<a href="#articles" style="color:var(--text);text-decoration:none">Articles</a>
+<a href="#topics" style="color:var(--text);text-decoration:none">Topics</a>
+<a href="#toolkit" style="color:var(--text);text-decoration:none">Toolkit</a>
+<a href="#about" style="color:var(--text);text-decoration:none">About</a>
+<a href="#contact" style="color:var(--text);text-decoration:none">Contact</a>
+</nav>
+</div>
+</div>
+<div style="max-width:960px;margin:0 auto;padding:48px 16px 36px;display:flex;flex-wrap:wrap;align-items:center;gap:32px">
+<div style="flex:1 1 380px;min-width:0">
+<p style="margin:0 0 10px;color:var(--warm);font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:13px">Practical business analysis</p>
+<h1 style="margin:0 0 14px;font-size:clamp(32px,6vw,50px);line-height:1.1">Practical ideas for business analysts who want clearer requirements and better projects.</h1>
+<p style="margin:0 0 24px;font-size:19px;color:var(--muted)">Real-world notes on requirements, process, stakeholders, Agile and AI, with a special focus on the insurance domain. Written by a working BA with 15+ years across many kinds of projects.</p>
+<div style="display:flex;flex-wrap:wrap;gap:10px">
+<a href="#articles" style="background:var(--accent);color:var(--bg);padding:11px 18px;border-radius:999px;text-decoration:none;font-weight:600">Read the latest article</a>
+<a href="#toolkit" style="border:1px solid var(--line);color:var(--text);padding:11px 18px;border-radius:999px;text-decoration:none">Free BA toolkit</a>
+</div>
+</div>
+<div style="flex:1 1 300px;min-width:0;max-width:440px;margin:0 auto">
+<svg viewBox="0 0 400 300" role="img" aria-label="Illustration of a business analyst's board with a process flow, sticky notes and a chart" style="width:100%;height:auto;display:block">
+<rect x="10" y="10" width="380" height="260" rx="18" style="fill:var(--card);stroke:var(--line)" stroke-width="2"/>
+<rect x="10" y="10" width="380" height="34" rx="18" style="fill:var(--accent-soft)"/>
+<circle cx="34" cy="27" r="5" style="fill:var(--warm)"/><circle cx="52" cy="27" r="5" style="fill:var(--accent)"/><circle cx="70" cy="27" r="5" style="fill:var(--line)"/>
+<rect x="34" y="66" width="70" height="38" rx="8" style="fill:var(--accent)"/>
+<rect x="140" y="66" width="70" height="38" rx="8" style="fill:none;stroke:var(--accent)" stroke-width="2.5"/>
+<path d="M281 64 L313 85 L281 106 L249 85 Z" style="fill:none;stroke:var(--warm)" stroke-width="2.5"/>
+<path d="M104 85 H136 M210 85 H245" style="stroke:var(--muted)" stroke-width="2.5" fill="none"/>
+<path d="M130 80 L137 85 L130 90 M239 80 L246 85 L239 90" style="stroke:var(--muted)" stroke-width="2.5" fill="none"/>
+<path d="M281 106 V132 H175 V150" style="stroke:var(--muted)" stroke-width="2.5" fill="none"/>
+<rect x="140" y="150" width="70" height="34" rx="8" style="fill:var(--accent-soft);stroke:var(--accent)" stroke-width="2"/>
+<rect x="48" y="78" width="42" height="5" rx="2.5" style="fill:var(--bg)"/><rect x="48" y="88" width="28" height="5" rx="2.5" style="fill:var(--bg)"/>
+<rect x="154" y="78" width="42" height="5" rx="2.5" style="fill:var(--accent)"/><rect x="154" y="88" width="28" height="5" rx="2.5" style="fill:var(--accent)"/>
+<g transform="rotate(-6 70 205)"><rect x="34" y="170" width="74" height="70" rx="4" style="fill:#f6d365"/><rect x="44" y="184" width="50" height="5" rx="2.5" fill="#8a6d1f"/><rect x="44" y="196" width="38" height="5" rx="2.5" fill="#8a6d1f"/><rect x="44" y="208" width="44" height="5" rx="2.5" fill="#8a6d1f"/></g>
+<g transform="rotate(5 85 205)"><rect x="232" y="150" width="62" height="58" rx="4" style="fill:#a8e0c8"/><rect x="241" y="163" width="42" height="5" rx="2.5" fill="#2f6f55"/><rect x="241" y="175" width="30" height="5" rx="2.5" fill="#2f6f55"/></g>
+<rect x="316" y="196" width="14" height="50" rx="3" style="fill:var(--accent)"/>
+<rect x="336" y="176" width="14" height="70" rx="3" style="fill:var(--warm)"/>
+<rect x="356" y="160" width="14" height="86" rx="3" style="fill:var(--accent)"/>
+<path d="M312 250 H376" style="stroke:var(--muted)" stroke-width="2"/>
+<circle cx="350" cy="110" r="26" style="fill:var(--accent-soft);stroke:var(--accent)" stroke-width="2"/>
+<path d="M339 110 L347 118 L362 101" style="stroke:var(--accent)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+</div>
+</div>
+</header>
+
+<style>
+.wrap{max-width:960px;margin:0 auto;padding:0 16px}
+section{padding:32px 0}
+h2{font-size:26px;margin:0 0 6px}
+.lead{color:var(--muted);margin:0 0 20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;margin-bottom:16px}
+.meta{color:var(--muted);font-size:14px;margin:0 0 6px}
+.tag{display:inline-block;background:var(--accent-soft);color:var(--accent);font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;margin:0 6px 6px 0}
+.card h3{margin:4px 0 10px;font-size:23px;line-height:1.3}
+.card ol,.card ul{padding-left:20px;margin:8px 0}
+pre{background:var(--accent-soft);border-radius:10px;padding:14px;white-space:pre-wrap;font-size:14px;margin:12px 0;font-family:ui-monospace,Menlo,Consolas,monospace}
+</style>
+<section id="articles">
+<div class="wrap">
+<h2>Latest article</h2>
+<p class="lead">Fresh thinking from real projects, newest first.</p>
+<article class="card">
+<svg viewBox="0 0 640 170" role="img" aria-label="Insurance claim journey from first notice of loss to settlement" style="width:100%;height:auto;display:block;margin:0 0 18px;border-radius:10px">
+<rect width="640" height="170" rx="10" style="fill:var(--accent-soft)"/>
+<path d="M88 78 H552" style="stroke:var(--accent)" stroke-width="3" stroke-dasharray="6 6" fill="none"/>
+<g><circle cx="88" cy="78" r="30" style="fill:var(--warm)"/><path d="M76 66 h24 v24 h-24 z M80 74 h16 M80 80 h16 M80 86 h10" style="stroke:#fff" stroke-width="2.5" fill="none"/></g>
+<g><circle cx="204" cy="78" r="26" style="fill:var(--card);stroke:var(--accent)" stroke-width="3"/><path d="M194 70 h20 v18 h-20 z M199 79 l4 4 l7 -8" style="stroke:var(--accent)" stroke-width="2.5" fill="none"/></g>
+<g><circle cx="320" cy="78" r="26" style="fill:var(--card);stroke:var(--accent)" stroke-width="3"/><path d="M308 86 l12 -18 l12 18 z M320 76 v5 M320 84 v1" style="stroke:var(--accent)" stroke-width="2.5" fill="none"/></g>
+<g><circle cx="436" cy="78" r="26" style="fill:var(--card);stroke:var(--accent)" stroke-width="3"/><circle cx="436" cy="72" r="6" style="stroke:var(--accent)" stroke-width="2.5" fill="none"/><path d="M425 89 q11 -12 22 0" style="stroke:var(--accent)" stroke-width="2.5" fill="none"/></g>
+<g><circle cx="552" cy="78" r="30" style="fill:var(--accent)"/><path d="M539 79 l9 9 l17 -19" style="stroke:#fff" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+<text x="88" y="138" text-anchor="middle" font-size="15" font-weight="700" style="fill:var(--text)">FNOL</text>
+<text x="204" y="138" text-anchor="middle" font-size="15" style="fill:var(--text)">Policy check</text>
+<text x="320" y="138" text-anchor="middle" font-size="15" style="fill:var(--text)">Triage</text>
+<text x="436" y="138" text-anchor="middle" font-size="15" style="fill:var(--text)">Adjuster</text>
+<text x="552" y="138" text-anchor="middle" font-size="15" font-weight="700" style="fill:var(--text)">Settlement</text>
+</svg>
+<p class="meta">Tuesday, 15 December 2026 · 3 min read</p>
+<span class="tag">Requirements</span><span class="tag">Insurance</span>
+<h3>Writing acceptance criteria for First Notice of Loss</h3>
+<p>First Notice of Loss (FNOL) is where every insurance claim starts, so vague requirements here cause trouble all the way to settlement. A story like "As a claims handler, I want to register a new claim" is fine as a headline, but the acceptance criteria do the real work.</p>
+<p>Three things worth checking in FNOL criteria:</p>
+<ol>
+<li><strong>Policy match:</strong> what happens when the loss date falls outside the policy period, or the policy is cancelled?</li>
+<li><strong>Mandatory data:</strong> which fields block submission, and which can be filled in later?</li>
+<li><strong>Duplicate check:</strong> how does the system spot a second notice for the same loss?</li>
+</ol>
+<p>Given / When / Then keeps testers and developers reading the same thing:</p>
+<pre>Given an active commercial property policy
+When the loss date is outside the policy period
+Then the claim is saved as "Coverage review"
+And the handler sees the reason on screen</pre>
+<p><strong>Takeaway for any domain:</strong> one clear rule per criterion. If a criterion needs the word "and" twice, it is usually two criteria.</p>
+</article>
+</div>
+</section>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
+.tile strong{display:block;margin-bottom:4px;font-size:17px}
+.tile span{color:var(--muted);font-size:15px}
+.tile .ico{display:inline-block;width:34px;height:34px;border-radius:9px;background:var(--accent-soft);color:var(--accent);font-weight:800;text-align:center;line-height:34px;margin-bottom:10px}
+</style>
+<section id="topics">
+<div class="wrap">
+<h2>Browse by topic</h2>
+<p class="lead">Articles are grouped so you can follow one theme from start to finish.</p>
+<div class="grid">
+<div class="tile"><span class="ico">R</span><strong>Requirements</strong><span>Elicitation, user stories, acceptance criteria, BRDs and FRDs.</span></div>
+<div class="tile"><span class="ico">P</span><strong>Process &amp; modelling</strong><span>As-is and to-be flows, BPMN, finding the real bottleneck.</span></div>
+<div class="tile"><span class="ico">S</span><strong>Stakeholders</strong><span>Workshops, interviews, JAD sessions and getting sign-off.</span></div>
+<div class="tile"><span class="ico">A</span><strong>Agile delivery</strong><span>Backlogs, refinement, sprint reviews and working with Scrum teams.</span></div>
+<div class="tile"><span class="ico">I</span><strong>Insurance domain</strong><span>Claims from FNOL to settlement, coverage, estimates and adjusters.</span></div>
+<div class="tile"><span class="ico">AI</span><strong>AI for BAs</strong><span>Defining AI use cases, business rules and validating model output.</span></div>
+<div class="tile"><span class="ico">T</span><strong>Testing &amp; UAT</strong><span>UAT plans, traceability and test scenarios a business user can run.</span></div>
+<div class="tile"><span class="ico">C</span><strong>Career</strong><span>Growing as a BA, interviews, certifications and moving into new domains.</span></div>
+</div>
+</div>
+</section>
+
+<style>
+.kit h3{font-size:19px;margin:0 0 8px}
+.kit ul{padding-left:20px;margin:6px 0 0}
+.kit li{margin-bottom:4px}
+</style>
+<section id="toolkit">
+<div class="wrap">
+<h2>BA toolkit</h2>
+<p class="lead">Quick checklists to use on your next project.</p>
+<div class="grid kit">
+<div class="card" style="margin:0"><h3>Good user story check</h3><ul><li>Names a real user role</li><li>States the value, not only the feature</li><li>Small enough for one sprint</li><li>Has testable acceptance criteria</li><li>Open questions are written down</li></ul></div>
+<div class="card" style="margin:0"><h3>Requirements workshop prep</h3><ul><li>One clear goal for the session</li><li>Right decision-makers invited</li><li>Current process mapped in advance</li><li>Parking lot for side topics</li><li>Notes and actions sent the same day</li></ul></div>
+<div class="card" style="margin:0"><h3>UAT readiness</h3><ul><li>Scenarios written in business language</li><li>Test data agreed with users</li><li>Each requirement traced to a test</li><li>Defect triage owner named</li><li>Sign-off criteria agreed up front</li></ul></div>
+</div>
+</div>
+</section>
+
+<style>
+footer{border-top:1px solid var(--line);margin-top:24px}
+.note{color:var(--muted);font-size:14px}
+</style>
+<section id="about">
+<div class="wrap">
+<div class="card" style="display:flex;flex-wrap:wrap;gap:20px;align-items:center">
+<div style="width:72px;height:72px;border-radius:50%;background:var(--accent);color:var(--bg);font-weight:800;font-size:28px;display:flex;align-items:center;justify-content:center;flex-shrink:0">AA</div>
+<div style="flex:1;min-width:240px">
+<h2 style="margin:0 0 6px">About the author</h2>
+<p style="margin:0">I'm Ajai, a Senior Business Analyst with 15+ years across enterprise web and mobile applications, digital platforms and consulting, and a specialist in insurance claims and AI-enabled solutions. Certified ScrumMaster. I started The BA Desk to share what works on real projects.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<div class="wrap">
+<div class="card" style="text-align:center">
+<h2 style="margin:0 0 6px">Let's connect</h2>
+<p class="lead" style="margin-bottom:16px">Questions, topic ideas or BA roles to discuss? Reach out on LinkedIn.</p>
+<a href="https://www.linkedin.com/in/ajai-antony-seniorba/" style="background:var(--accent);color:var(--bg);padding:11px 20px;border-radius:999px;text-decoration:none;font-weight:600;display:inline-block">Connect on LinkedIn</a>
+</div>
+</div>
+</section>
+<footer>
+<div class="wrap" style="padding:20px 16px 40px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px">
+<p class="note" style="margin:0">© 2026 The BA Desk · by Ajai A</p>
+<p class="note" style="margin:0">Practical business analysis</p>
+</div>
+</footer>
+</body>
+</html>
